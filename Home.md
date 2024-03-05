@@ -1,6 +1,7 @@
-Welcome to the basic-personal-finance-calculator wiki!
 Wiki Home Page
+
 Welcome to the Basic Personal Finance Calculator Wiki!
+
 This Wiki serves as a comprehensive guide for users and contributors of the Basic Personal Finance Calculator. Here, you'll find everything you need to know about using the application, its features, technical documentation, and how you can contribute to its ongoing development.
 
 User Guide
